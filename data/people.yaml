@@ -1,0 +1,21 @@
+# Add your contacts here. Each person can have a birthday, anniversary, or both.
+#
+# Fields:
+#   name         — display name
+#   relationship — e.g. mother, best friend, colleague, partner, sibling
+#   birthday     — YYYY-MM-DD  (use --MM-DD if birth year unknown)
+#   anniversary  — YYYY-MM-DD  (optional)
+#   notes        — hobbies, recent life events, shared memories (helps Claude personalise)
+#   phone        — E.164 format e.g. +14155550001
+#                  if set: you receive a reminder AND a direct message is sent to them on day-of
+#   groups       — list of WhatsApp group IDs to post into on day-of
+#                  get group IDs via: GET /v19.0/{phone-number-id}/groups  (see README)
+
+people:
+  - name: "Sush"
+    relationship: "best friend"
+    birthday: "--04-21"
+    anniversary: null
+    notes: "Super chill, coolest person around. Friends since engineering college days — 25 years of friendship."
+    phone: "+19787614185"
+    groups: []
